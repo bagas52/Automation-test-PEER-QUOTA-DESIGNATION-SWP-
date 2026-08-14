@@ -1,0 +1,6 @@
+test_cache
+test-result
+playwright-report
+node_modules
+.env
+.env.local
